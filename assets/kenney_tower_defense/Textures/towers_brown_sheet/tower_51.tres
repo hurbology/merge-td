@@ -1,0 +1,9 @@
+[gd_resource type="AtlasTexture" format=3 uid="uid://dbca0typhi05a"]
+
+[ext_resource type="Texture2D" uid="uid://btwcnfjxeqp6a" path="res://assets/kenney_tower_defense/Spritesheet/towers_brown_sheet.png" id="1_atlas"]
+
+[resource]
+resource_name = "tower_51"
+atlas = ExtResource("1_atlas")
+region = Rect2(0, 0, 103, 78)
+filter_clip = true

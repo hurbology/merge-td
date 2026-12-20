@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://ceg56smm6yoq7"]
+
+[ext_resource type="Script" uid="uid://baqibywbx8ef0" path="res://Scripts/deck.gd" id="1_io7pv"]
+[ext_resource type="PackedScene" uid="uid://b45ghkkexc0mf" path="res://Scenes/hand.tscn" id="2_nlncs"]
+
+[node name="Deck" type="Node2D" unique_id=199251381]
+script = ExtResource("1_io7pv")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1173986908]
+
+[node name="Hand" parent="CanvasLayer" unique_id=240914051 instance=ExtResource("2_nlncs")]
+position = Vector2(320, 1200)
+handRadius = 1000
+
+[node name="Button" type="Button" parent="." unique_id=256360062]
+offset_right = 8.0
+offset_bottom = 8.0
+text = "SPAWN CARD: Attack"
+
+[node name="Button2" type="Button" parent="." unique_id=220832412]
+offset_top = 35.0
+offset_right = 196.0
+offset_bottom = 66.0
+text = "SPAWN CARD: Defence"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]

@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://oqmq22oq7lcq"]
+
+[ext_resource type="Script" uid="uid://ct1cuvkeq3hqf" path="res://Scripts/tower.gd" id="1_mh5eo"]
+[ext_resource type="Texture2D" uid="uid://u143y82dwut5" path="res://icon.svg" id="1_ndpwd"]
+
+[node name="Tower" type="Node2D" unique_id=1044653905]
+script = ExtResource("1_mh5eo")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=209909446]
+scale = Vector2(0.125, 0.125)
+texture = ExtResource("1_ndpwd")

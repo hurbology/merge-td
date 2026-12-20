@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://cqxlmwjty72b7"]
+
+[ext_resource type="Script" uid="uid://cm53yidxd1jdt" path="res://Scripts/enemy.gd" id="1_1f0kj"]
+[ext_resource type="Texture2D" uid="uid://u143y82dwut5" path="res://icon.svg" id="2_afpow"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_287tu"]
+size = Vector2(16, 16)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_21xkr"]
+bg_color = Color(0.81640625, 0.1013393, 0.13180298, 1)
+corner_radius_top_left = 1
+corner_radius_top_right = 1
+corner_radius_bottom_right = 1
+corner_radius_bottom_left = 1
+
+[node name="Enemy" type="PathFollow2D" unique_id=1142361434]
+script = ExtResource("1_1f0kj")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1167414709]
+scale = Vector2(0.125, 0.125)
+texture = ExtResource("2_afpow")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=697223053]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1393307569]
+shape = SubResource("RectangleShape2D_287tu")
+
+[node name="HealthBar" type="ProgressBar" parent="." unique_id=1374577116]
+offset_left = -8.0
+offset_top = -13.0
+offset_right = 8.0
+offset_bottom = -9.0
+theme_override_styles/fill = SubResource("StyleBoxFlat_21xkr")
+value = 100.0
+show_percentage = false

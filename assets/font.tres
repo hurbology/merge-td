@@ -1,0 +1,10 @@
+[gd_resource type="Theme" format=3 uid="uid://bx3dxg3mhw24j"]
+
+[ext_resource type="FontFile" uid="uid://ut55wxyg13mg" path="res://assets/Peaberry-Font-v2.0/Peaberry-Font-v2.0/Peaberry Font Family/Peaberry Monospace/Peaberry-Mono.otf" id="1_fiqku"]
+[ext_resource type="FontFile" uid="uid://b5oh6mwusl7e0" path="res://assets/Peaberry-Font-v2.0/Peaberry-Font-v2.0/Peaberry Font Family/Peaberry Base/Peaberry-Base.otf" id="2_dtj20"]
+
+[resource]
+default_font = ExtResource("1_fiqku")
+RichTextLabel/fonts/italics_font = ExtResource("1_fiqku")
+RichTextLabel/fonts/mono_font = ExtResource("1_fiqku")
+RichTextLabel/fonts/normal_font = ExtResource("2_dtj20")

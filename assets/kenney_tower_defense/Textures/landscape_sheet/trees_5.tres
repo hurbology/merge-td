@@ -1,0 +1,9 @@
+[gd_resource type="AtlasTexture" format=3 uid="uid://b4v5q65rn8t2l"]
+
+[ext_resource type="Texture2D" uid="uid://dprudxudfnmqw" path="res://assets/kenney_tower_defense/Spritesheet/landscape_sheet.png" id="1_atlas"]
+
+[resource]
+resource_name = "trees_5"
+atlas = ExtResource("1_atlas")
+region = Rect2(1324, 99, 132, 126)
+filter_clip = true

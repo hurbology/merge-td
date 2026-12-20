@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://cl0b48yrlua6g"]
+
+[ext_resource type="Theme" uid="uid://bx3dxg3mhw24j" path="res://assets/font.tres" id="1_6ng1r"]
+
+[node name="Node2D" type="Node2D" unique_id=1252273047]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=589965963]
+visible = false
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=623301259]
+offset_right = 640.0
+offset_bottom = 360.0
+color = Color(0.061361708, 0.02337649, 0.09375, 1)
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=811995381]
+
+[node name="Control" type="Control" parent="." unique_id=2088033179]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+theme = ExtResource("1_6ng1r")
+
+[node name="CurrencyAmountLabel" type="RichTextLabel" parent="Control" unique_id=2123855354]
+layout_mode = 0
+offset_left = 248.0
+offset_top = 16.0
+offset_right = 391.0
+offset_bottom = 64.0
+theme = ExtResource("1_6ng1r")
+bbcode_enabled = true
+text = "[center]Currency: 100"
+
+[node name="Button" type="Button" parent="Control" unique_id=1755128167]
+layout_mode = 0
+offset_left = 256.0
+offset_top = 256.0
+offset_right = 384.0
+offset_bottom = 320.0
+theme = ExtResource("1_6ng1r")
+text = "CLICK"

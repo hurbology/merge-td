@@ -1,0 +1,86 @@
+[gd_scene format=3 uid="uid://cq1ogfieg6p8e"]
+
+[ext_resource type="Texture2D" uid="uid://du3qut1q4hgl2" path="res://assets/Sprites/card_base.png" id="1_brehn"]
+[ext_resource type="Script" uid="uid://c7cr153regr3n" path="res://Scripts/card.gd" id="1_e6po8"]
+[ext_resource type="Texture2D" uid="uid://c382q2gthd5y" path="res://assets/Sprites/mana_slot.png" id="2_eumee"]
+[ext_resource type="FontFile" uid="uid://45yff3y5tfps" path="res://assets/Peaberry-Font-v2.0/Peaberry-Font-v2.0/Peaberry Font Family/Peaberry Base/PeaberryBase.ttf" id="3_e6po8"]
+[ext_resource type="Texture2D" uid="uid://ctljr3vkdpoiw" path="res://assets/Sprites/attack_card_image.png" id="5_bnspj"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_6f2a8"]
+font = ExtResource("3_e6po8")
+font_size = 10
+
+[sub_resource type="LabelSettings" id="LabelSettings_bnspj"]
+font = ExtResource("3_e6po8")
+
+[sub_resource type="LabelSettings" id="LabelSettings_xnv4g"]
+font = ExtResource("3_e6po8")
+font_size = 11
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e6po8"]
+size = Vector2(80, 128)
+
+[node name="Card" type="Node2D" unique_id=1190713384]
+script = ExtResource("1_e6po8")
+
+[node name="CardBaseSprite" type="Sprite2D" parent="." unique_id=326314260]
+texture = ExtResource("1_brehn")
+
+[node name="CostDisplay" type="Node2D" parent="." unique_id=960331400]
+position = Vector2(32, -58)
+
+[node name="CostBasedSprite" type="Sprite2D" parent="CostDisplay" unique_id=1424780068]
+texture = ExtResource("2_eumee")
+
+[node name="CostLabel" type="Label" parent="CostDisplay" unique_id=1905152616]
+offset_left = -4.0
+offset_top = -6.0
+offset_right = 4.0
+offset_bottom = 5.0
+text = "1"
+label_settings = SubResource("LabelSettings_6f2a8")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CardName" type="Node2D" parent="." unique_id=1060294284]
+
+[node name="NameLabel" type="Label" parent="CardName" unique_id=2030403764]
+custom_minimum_size = Vector2(1, 1)
+offset_left = -37.0
+offset_top = -54.0
+offset_right = 37.0
+offset_bottom = -38.0
+text = "Card Name"
+label_settings = SubResource("LabelSettings_bnspj")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 1
+minimum_font_size = 8
+
+[node name="CardImage" type="Node2D" parent="CardName" unique_id=479178931]
+
+[node name="CardImageSprite" type="Sprite2D" parent="CardName/CardImage" unique_id=1832150314]
+position = Vector2(0, -15)
+texture = ExtResource("5_bnspj")
+
+[node name="DescriptionLabel" type="Label" parent="." unique_id=2030660041]
+custom_minimum_size = Vector2(1, 1)
+offset_left = -32.0
+offset_top = 10.0
+offset_right = 32.0
+offset_bottom = 56.0
+text = "Card Description"
+label_settings = SubResource("LabelSettings_xnv4g")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 1
+
+[node name="Area2D" type="Area2D" parent="." unique_id=329429845]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=464886838]
+position = Vector2(0, -2)
+shape = SubResource("RectangleShape2D_e6po8")
+
+[connection signal="input_event" from="Area2D" to="." method="_on_area_2d_input_event"]
+[connection signal="mouse_entered" from="Area2D" to="." method="_on_area_2d_mouse_entered"]
+[connection signal="mouse_exited" from="Area2D" to="." method="_on_area_2d_mouse_exited"]
